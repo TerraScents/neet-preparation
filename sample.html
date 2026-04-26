@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free Sample — NEET Platform</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎯</text></svg>" />
+  <style>
+    .sample-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 28px; max-width: 1160px; margin: 0 auto; }
+    .sample-chapter { background: var(--card); border-radius: var(--radius); border: 1px solid var(--border); overflow: hidden; box-shadow: var(--shadow); }
+    .sample-chapter-head { padding: 20px 24px; background: linear-gradient(135deg, var(--primary-light), #e0f2fe); border-bottom: 1px solid var(--border); }
+    .sample-chapter-head h3 { font-size: 1.05rem; font-weight: 700; margin-bottom: 4px; }
+    .sample-chapter-head .meta { font-size: 0.78rem; color: var(--text-muted); }
+    .sample-chapter-body { padding: 20px 24px; }
+    .free-tag { display: inline-flex; align-items: center; gap: 4px; background: #d1fae5; color: #065f46; font-size: 0.72rem; font-weight: 700; padding: 3px 10px; border-radius: 100px; margin-bottom: 12px; }
+    .blur-section { position: relative; }
+    .blur-content { filter: blur(5px); user-select: none; pointer-events: none; }
+    .blur-overlay { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; background: rgba(255,255,255,0.6); backdrop-filter: blur(2px); border-radius: 8px; gap: 10px; }
+    .blur-overlay p { font-size: 0.82rem; color: var(--text-muted); font-weight: 500; }
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="logo">NEET<span>Prep</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="index.html#pricing">Pricing</a></li>
+      <li><a href="payment.html" class="nav-cta">Unlock Access →</a></li>
+    </ul>
+    <div class="hamburger"><span></span><span></span><span></span></div>
+  </div>
+</nav>
+
+<!-- HEADER -->
+<div style="background:linear-gradient(135deg,#eff6ff,#f0fdf4);padding:52px 24px 40px;text-align:center;">
+  <span class="section-tag">Free Preview</span>
+  <h1 style="font-size:clamp(1.6rem,3.5vw,2.2rem);font-weight:800;margin:12px 0 10px;letter-spacing:-0.5px;">Sample Study Material</h1>
+  <p style="color:var(--text-muted);max-width:540px;margin:0 auto 24px;">Get a taste of the premium content. Unlock the full platform for all 97 chapters.</p>
+  <a href="payment.html" class="btn btn-primary">Unlock All Chapters — ₹199</a>
+</div>
+
+<!-- SAMPLE BANNER -->
+<div style="padding:24px 24px 0;">
+  <div class="sample-banner">
+    <span style="font-size:1.5rem;">⭐</span>
+    <p>You're viewing free sample content. Unlock full access for PYQs, all formulas, and complete revision notes for every chapter.</p>
+    <a href="payment.html" class="btn btn-accent" style="white-space:nowrap;flex-shrink:0;">Get Full Access</a>
+  </div>
+</div>
+
+<!-- SAMPLE CONTENT -->
+<section class="section" style="padding-top:36px;">
+  <div class="sample-grid">
+
+    <!-- PHYSICS SAMPLE: Laws of Motion -->
+    <div class="sample-chapter" id="physics">
+      <div class="sample-chapter-head">
+        <div style="display:flex;align-items:center;gap:10px;margin-bottom:6px;"><span style="font-size:1.4rem;">⚡</span><div><h3>Laws of Motion</h3><span class="meta">Physics · Class 11</span></div></div>
+        <span class="free-tag">✓ Free Sample</span>
+      </div>
+      <div class="sample-chapter-body">
+        <div class="content-section">
+          <h3>🎯 Key Concepts</h3>
+          <div class="concept-card">Newton's 1st Law: A body remains at rest or in uniform motion unless acted upon by an external force. This is the law of inertia.</div>
+          <div class="concept-card">Newton's 2nd Law: F = ma. The rate of change of momentum equals the net external force applied.</div>
+          <div class="concept-card">Newton's 3rd Law: Every action has an equal and opposite reaction acting on different bodies.</div>
+        </div>
+        <div class="content-section">
+          <h3>📐 Important Formulas</h3>
+          <div class="formula-box">
+            <span class="formula-name">Newton's Second Law</span>
+            <span class="formula-eq">F = ma</span>
+            <br><span class="formula-note">// F in Newton, m in kg, a in m/s²</span>
+          </div>
+          <div class="formula-box">
+            <span class="formula-name">Friction Force</span>
+            <span class="formula-eq">f = μN</span>
+            <br><span class="formula-note">// μ = coefficient of friction, N = normal force</span>
+          </div>
+        </div>
+        <div class="content-section">
+          <h3>📋 PYQ Sample</h3>
+          <div class="pyq-card">
+            <span class="pyq-year">NEET 2022</span>
+            <div class="pyq-q">1. A block of mass 5 kg on a rough surface. μ = 0.4. Minimum force to just move it (g = 10 m/s²):</div>
+            <div class="pyq-options">
+              <div class="pyq-opt" data-idx="0" data-correct="0" onclick="checkOpt(this)">(A) 20 N</div>
+              <div class="pyq-opt" data-idx="1" data-correct="0" onclick="checkOpt(this)">(B) 25 N</div>
+              <div class="pyq-opt" data-idx="2" data-correct="0" onclick="checkOpt(this)">(C) 10 N</div>
+              <div class="pyq-opt" data-idx="3" data-correct="0" onclick="checkOpt(this)">(D) 40 N</div>
+            </div>
+            <button class="show-ans-btn" onclick="toggleAns(this)">Show Answer</button>
+            <div class="pyq-ans">✓ Answer: (A) 20 N — f = μmg = 0.4 × 5 × 10 = 20 N</div>
+          </div>
+        </div>
+        <!-- BLURRED rest -->
+        <div class="blur-section">
+          <div class="blur-content">
+            <div class="content-section">
+              <h3>⚡ Tips & Tricks</h3>
+              <div class="tip-item">Always draw FBD before solving any force problem in NEET.</div>
+              <div class="tip-item">Pseudo force = ma directed opposite to acceleration of non-inertial frame.</div>
+            </div>
+            <div class="content-section">
+              <h3>📋 More PYQs (4 more questions)</h3>
+              <div class="pyq-card"><div class="pyq-q">Hidden PYQ question...</div></div>
+            </div>
+          </div>
+          <div class="blur-overlay">
+            <span style="font-size:1.8rem;">🔒</span>
+            <p>4 more PYQs + Tips locked</p>
+            <a href="payment.html" class="btn btn-primary" style="padding:9px 20px;font-size:0.85rem;">Unlock for ₹199</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CHEMISTRY SAMPLE: Structure of Atom -->
+    <div class="sample-chapter" id="chemistry">
+      <div class="sample-chapter-head" style="background:linear-gradient(135deg,#f0fdf4,#d1fae5);">
+        <div style="display:flex;align-items:center;gap:10px;margin-bottom:6px;"><span style="font-size:1.4rem;">🧪</span><div><h3>Structure of Atom</h3><span class="meta">Chemistry · Class 11</span></div></div>
+        <span class="free-tag">✓ Free Sample</span>
+      </div>
+      <div class="sample-chapter-body">
+        <div class="content-section">
+          <h3>🎯 Key Concepts</h3>
+          <div class="concept-card">Bohr's model: electrons orbit in fixed quantised energy levels. Angular momentum mvr = nh/2π.</div>
+          <div class="concept-card">Energy of nth orbit in hydrogen: Eₙ = −13.6/n² eV. Negative sign → bound state.</div>
+          <div class="concept-card">Spectral series: Lyman (UV, n→1), Balmer (Visible, n→2), Paschen (IR, n→3).</div>
+        </div>
+        <div class="content-section">
+          <h3>📐 Important Formulas</h3>
+          <div class="formula-box">
+            <span class="formula-name">Energy of hydrogen orbital</span>
+            <span class="formula-eq">Eₙ = −13.6/n² eV</span>
+            <br><span class="formula-note">// For H-like atoms: Eₙ = −13.6 Z²/n² eV</span>
+          </div>
+          <div class="formula-box">
+            <span class="formula-name">Bohr Radius</span>
+            <span class="formula-eq">rₙ = 0.529 × n² Å</span>
+            <br><span class="formula-note">// r₁ = 0.529 Å for hydrogen ground state</span>
+          </div>
+        </div>
+        <div class="content-section">
+          <h3>📋 PYQ Sample</h3>
+          <div class="pyq-card">
+            <span class="pyq-year">NEET 2022</span>
+            <div class="pyq-q">1. Energy of electron in 3rd Bohr orbit of hydrogen atom is:</div>
+            <div class="pyq-options">
+              <div class="pyq-opt" data-idx="0" data-correct="0" onclick="checkOpt(this)">(A) −1.51 eV</div>
+              <div class="pyq-opt" data-idx="1" data-correct="0" onclick="checkOpt(this)">(B) −3.4 eV</div>
+              <div class="pyq-opt" data-idx="2" data-correct="0" onclick="checkOpt(this)">(C) −13.6 eV</div>
+              <div class="pyq-opt" data-idx="3" data-correct="0" onclick="checkOpt(this)">(D) −0.85 eV</div>
+            </div>
+            <button class="show-ans-btn" onclick="toggleAns(this)">Show Answer</button>
+            <div class="pyq-ans">✓ Answer: (A) −1.51 eV — E₃ = −13.6/9 = −1.51 eV</div>
+          </div>
+        </div>
+        <div class="blur-section">
+          <div class="blur-content">
+            <div class="content-section">
+              <h3>⚡ Tips & Tricks</h3>
+              <div class="tip-item">Eₙ = −13.6/n² is among the most tested formulas in NEET Chemistry.</div>
+            </div>
+          </div>
+          <div class="blur-overlay">
+            <span style="font-size:1.8rem;">🔒</span>
+            <p>More PYQs + Tips locked</p>
+            <a href="payment.html" class="btn btn-primary" style="padding:9px 20px;font-size:0.85rem;">Unlock for ₹199</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- BIOLOGY SAMPLE: Cell -->
+    <div class="sample-chapter" id="biology">
+      <div class="sample-chapter-head" style="background:linear-gradient(135deg,#fefce8,#fef9c3);">
+        <div style="display:flex;align-items:center;gap:10px;margin-bottom:6px;"><span style="font-size:1.4rem;">🧬</span><div><h3>Cell: The Unit of Life</h3><span class="meta">Biology · Class 11</span></div></div>
+        <span class="free-tag">✓ Free Sample</span>
+      </div>
+      <div class="sample-chapter-body">
+        <div class="content-section">
+          <h3>🎯 Key Concepts</h3>
+          <div class="concept-card">Cell theory: all organisms are made of cells; cell is basic unit; all cells from pre-existing cells (Virchow).</div>
+          <div class="concept-card">Prokaryotes: no nuclear membrane (bacteria, archaea). Eukaryotes: true nucleus with membrane.</div>
+          <div class="concept-card">Cell membrane: fluid mosaic model (Singer & Nicolson, 1972) — bilipid layer with integral and peripheral proteins.</div>
+        </div>
+        <div class="content-section">
+          <h3>📐 Important Facts</h3>
+          <div class="formula-box">
+            <span class="formula-name">Ribosome sizes</span>
+            <span class="formula-eq">Prokaryote: 70S (50S+30S) | Eukaryote: 80S (60S+40S)</span>
+            <br><span class="formula-note">// S = Svedberg unit; asked every year in NEET</span>
+          </div>
+          <div class="formula-box">
+            <span class="formula-name">Mitochondria</span>
+            <span class="formula-eq">Powerhouse of cell · Has own 70S ribosomes + DNA</span>
+            <br><span class="formula-note">// Semi-autonomous organelle</span>
+          </div>
+        </div>
+        <div class="content-section">
+          <h3>📋 PYQ Sample</h3>
+          <div class="pyq-card">
+            <span class="pyq-year">NEET 2021</span>
+            <div class="pyq-q">1. Ribosome size in prokaryotic cells is:</div>
+            <div class="pyq-options">
+              <div class="pyq-opt" data-idx="0" data-correct="0" onclick="checkOpt(this)">(A) 70S</div>
+              <div class="pyq-opt" data-idx="1" data-correct="0" onclick="checkOpt(this)">(B) 80S</div>
+              <div class="pyq-opt" data-idx="2" data-correct="0" onclick="checkOpt(this)">(C) 60S</div>
+              <div class="pyq-opt" data-idx="3" data-correct="0" onclick="checkOpt(this)">(D) 40S</div>
+            </div>
+            <button class="show-ans-btn" onclick="toggleAns(this)">Show Answer</button>
+            <div class="pyq-ans">✓ Answer: (A) 70S — Prokaryotic ribosomes are 70S (50S + 30S subunits).</div>
+          </div>
+        </div>
+        <div class="blur-section">
+          <div class="blur-content">
+            <div class="content-section">
+              <h3>⚡ Tips & Tricks</h3>
+              <div class="tip-item">70S vs 80S is asked EVERY year — never mix up!</div>
+            </div>
+          </div>
+          <div class="blur-overlay">
+            <span style="font-size:1.8rem;">🔒</span>
+            <p>More PYQs + Tips locked</p>
+            <a href="payment.html" class="btn btn-primary" style="padding:9px 20px;font-size:0.85rem;">Unlock for ₹199</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- BOTTOM CTA -->
+<section style="background:linear-gradient(135deg,var(--primary),#1e40af);padding:56px 24px;text-align:center;margin-top:24px;">
+  <h2 style="color:#fff;font-size:clamp(1.4rem,3vw,1.9rem);font-weight:800;margin-bottom:10px;">Ready for the Full Content?</h2>
+  <p style="color:rgba(255,255,255,0.8);max-width:480px;margin:0 auto 28px;font-size:0.92rem;">All 97 chapters. 10–20 PYQs each. Complete formulas, notes, and tricks. Just ₹199 — one time.</p>
+  <a href="payment.html" class="btn btn-accent">Unlock Full Access — ₹199</a>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <a href="index.html" class="logo">NEET<span>Prep</span></a>
+      <p>Premium NEET preparation material for NEET aspirants.</p>
+      <p style="margin-top:10px;">📧 banasmitajena2405@gmail.com</p>
+    </div>
+    <div class="footer-col">
+      <h4>Pages</h4>
+      <a href="index.html">Home</a>
+      <a href="sample.html">Free Sample</a>
+      <a href="payment.html">Get Access</a>
+    </div>
+    <div class="footer-col">
+      <h4>Support</h4>
+      <a href="mailto:banasmitajena2405@gmail.com">Email Us</a>
+      <a href="index.html#pricing">Pricing</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 NEET2026 Platform.</span>
+    <span>Made for NEET aspirants 🎯</span>
+  </div>
+</footer>
+
+<script src="content.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
